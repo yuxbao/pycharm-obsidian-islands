@@ -4,10 +4,8 @@
   <version>1.0.0</version>
   <vendor url="https://github.com/yuxbao">Yuxbao</vendor>
 
-  <description><![CDATA[
-    <h2>Lagoon Reverie（潟湖遐想）</h2>
-    <p>A calm, low-saturation Python palette for JetBrains IDEs, with a
-    carefully tuned light and dark variant.</p>
+  <description><![CDATA[Lagoon Reverie (潟湖遐想) is a calm, low-saturation Python
+    palette for JetBrains IDEs, with carefully tuned light and dark variants.
     <ul>
       <li><b>Lagoon Reverie Light</b> — cyan identifiers, orchid keywords and
       sage strings on a soft <code>#FCFCFC</code> canvas.</li>
