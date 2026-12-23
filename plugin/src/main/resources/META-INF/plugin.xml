@@ -4,8 +4,9 @@
   <version>1.0.0</version>
   <vendor url="https://github.com/yuxbao">Yuxbao</vendor>
 
-  <description><![CDATA[Lagoon Reverie (潟湖遐想) is a calm, low-saturation Python
+  <description><![CDATA[Lagoon Reverie is a calm, low-saturation Python color
     palette for JetBrains IDEs, with carefully tuned light and dark variants.
+    Its name means "lagoon reverie" (潟湖遐想).
     <ul>
       <li><b>Lagoon Reverie Light</b> — cyan identifiers, orchid keywords and
       sage strings on a soft <code>#FCFCFC</code> canvas.</li>
