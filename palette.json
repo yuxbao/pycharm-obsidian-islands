@@ -1,0 +1,79 @@
+{
+  "name": "Obsidian Islands Light",
+  "testedWith": {
+    "ide": "PyCharm 2026.3",
+    "os": "macOS",
+    "uiTheme": "Ayu Light (Islands UI)",
+    "uiThemeId": "com.ayuislands.theme.light.islands",
+    "ayuIslands": "2.8.9",
+    "editorFont": "JetBrainsMono Nerd Font Mono",
+    "editorFontSize": 17,
+    "lineSpacing": 1.1,
+    "ligatures": true
+  },
+  "reference": {
+    "obsidianTheme": "AnuPpuccin",
+    "extendedLightFlavor": "Nord",
+    "extendedFlavorId": "ctp-nord-light"
+  },
+  "surfaces": {
+    "editorBackground": "#FCFCFC",
+    "caret": "#F29718",
+    "currentLineBackground": "#F297181A",
+    "selectionBackground": "#035BD626",
+    "inactiveSelectionBackground": "#035BD612",
+    "gutterBackground": "#FCFCFC",
+    "lineNumbers": "#828E9F66",
+    "indentGuide": "#828E9F2E",
+    "consoleBackground": "#F8F9FA",
+    "searchResultBackground": "#FFE294"
+  },
+  "python": {
+    "defaultText": "#8FBCBB",
+    "keyword": "#B48EAD",
+    "keywordOperator": "#B48EAD",
+    "builtinName": "#D8AC54",
+    "number": "#5E81AC",
+    "stringUnicode": "#88A76C",
+    "stringBytes": "#88A76C",
+    "docstring": "#88A76C",
+    "validStringEscape": "#88A76C",
+    "invalidStringEscape": "#BF616A",
+    "lineComment": "#6B7785",
+    "decorator": "#6B7785",
+    "operationSign": "#BF616A",
+    "parentheses": "#5C6166",
+    "brackets": "#5C6166",
+    "braces": "#5C6166",
+    "comma": "#5C6166",
+    "dot": "#5C6166",
+    "classDefinition": "#5C6166",
+    "functionDefinition": "#5C6166",
+    "nestedFunctionDefinition": "#5C6166",
+    "keywordArgument": "#8FBCBB",
+    "functionCall": "#8FBCBB",
+    "methodCall": "#D8AC54",
+    "annotation": "#8FBCBB",
+    "localVariable": "#8FBCBB",
+    "parameter": "#8FBCBB",
+    "selfParameter": "#8FBCBB",
+    "predefinedDefinition": "#8FBCBB",
+    "predefinedUsage": "#8FBCBB",
+    "typeParameter": "#8FBCBB",
+    "fstringFragmentBraces": "#88A76C",
+    "fstringFragmentColon": "#88A76C",
+    "fstringFragmentTypeConversion": "#88A76C",
+    "fstringFormatSpecSpecialChar": "#88A76C",
+    "fstringFormatSpecNumber": "#88A76C"
+  },
+  "readabilityTuning": {
+    "punctuationAndDefinitions": {
+      "before": "#2E3440",
+      "after": "#5C6166"
+    },
+    "commentsAndDecorators": {
+      "before": "#434C5E",
+      "after": "#6B7785"
+    }
+  }
+}
