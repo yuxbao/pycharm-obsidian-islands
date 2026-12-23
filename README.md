@@ -27,6 +27,7 @@ Nord Light flavor):
 | `themes/Lagoon Reverie Light.icls` | Full editor color scheme for the light Islands UI |
 | `themes/Lagoon Reverie Dark.icls` | Full editor color scheme for the dark Islands UI |
 | `palette.json` | Final light and dark palettes in machine-readable form |
+| `plugin/` | JetBrains plugin source, build script and Marketplace distribution ZIP |
 | `examples/preview.py` | Sample Python for checking syntax colors |
 | `screenshots/` | Obsidian reference, light preview, dark preview |
 | `NOTICE.md` / `LICENSE` | Attribution and BSL-1.1 license text |
@@ -57,6 +58,25 @@ Full per-token values, including annotations, parameters, local variables,
 f-strings and string escapes, are in [`palette.json`](palette.json). Both
 schemes preserve the local editor font settings: **JetBrainsMono Nerd Font
 Mono**, 16 pt, line spacing 1.1, ligatures enabled.
+
+## JetBrains Marketplace
+
+Lagoon Reverie is also packaged as a JetBrains plugin (plugin ID
+`io.github.yuxbao.lagoon-reverie`, numeric ID `37645`):
+
+**[Lagoon Reverie on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37645-lagoon-reverie)**
+
+Version 1.0.0 was submitted for the Marketplace review on 2026-12-23. JetBrains
+normally performs its final check within two business days; the listing is not
+public until that review is complete. After approval, install it from
+**Settings → Plugins → Marketplace → Lagoon Reverie**, then find both schemes
+under **Settings → Editor → Color Scheme**.
+
+You can also test the uploaded build offline via
+**Settings → Plugins → gear → Install Plugin from Disk…** and selecting
+[`plugin/dist/lagoon-reverie-1.0.0.zip`](plugin/dist/lagoon-reverie-1.0.0.zip).
+The plugin supplies the two editor color schemes. For the complete Islands UI
+appearance, still install the two free UI themes listed below.
 
 ## Requirements
 
