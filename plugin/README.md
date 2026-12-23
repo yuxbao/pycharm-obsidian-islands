@@ -19,7 +19,7 @@ chrome, install the separate free UI plugins **Ayu Islands** and
 ```
 
 The reproducibly generated distribution is
-`dist/lagoon-reverie-1.0.0.zip`.
+`dist/lagoon-reverie-1.1.0.zip`.
 
 ## Install a local build
 

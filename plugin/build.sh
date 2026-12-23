@@ -14,6 +14,7 @@ VERSION="$(/usr/bin/sed -n 's:.*<version>\(.*\)</version>.*:\1:p' "$PLUGIN_DIR/s
 
 rm -rf "$STAGE"
 mkdir -p "$STAGE/META-INF" "$STAGE/themes" "$DIST_DIR"
+rm -f "$DIST_DIR"/lagoon-reverie-*.zip
 
 cp "$PLUGIN_DIR/src/main/resources/META-INF/plugin.xml" "$STAGE/META-INF/"
 cp "$PLUGIN_DIR/src/main/resources/META-INF/pluginIcon.svg" "$STAGE/META-INF/"

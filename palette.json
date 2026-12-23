@@ -1,14 +1,15 @@
 {
   "name": "Lagoon Reverie",
   "meaning": "潟湖遐想",
-  "version": "2.0",
+  "version": "2.1",
   "testedWith": {
     "ide": "PyCharm 2026.3",
     "os": "macOS",
     "editorFont": "JetBrainsMono Nerd Font Mono",
     "editorFontSize": 16,
     "lineSpacing": 1.1,
-    "ligatures": true
+    "ligatures": true,
+    "pluginVersion": "1.1.0"
   },
   "reference": {
     "obsidianTheme": "AnuPpuccin",
@@ -43,7 +44,8 @@
         "lineNumbers": "#828E9F66",
         "indentGuide": "#828E9F2E",
         "consoleBackground": "#F8F9FA",
-        "searchResultBackground": "#FFE294"
+        "searchResultBackground": "#FFE294",
+        "documentText": "#2E3440"
       },
       "python": {
         "defaultText": "#8FBCBB",
@@ -98,7 +100,8 @@
         "lineNumbers": "#4C566A",
         "indentGuide": "#3B4252",
         "consoleBackground": "#2E3440",
-        "searchResultBackground": "#434C5E"
+        "searchResultBackground": "#434C5E",
+        "documentText": "#D8DEE9"
       },
       "python": {
         "defaultText": "#88C0D0",
@@ -144,5 +147,49 @@
   "designNotes": {
     "light": "Softened neutral grays on an #FCFCFC surface.",
     "dark": "Nord Dark #2E3440 editor surface with a brighter, pastel Python palette; tuned for the Nord Islands UI."
+  },
+  "multiLanguage": {
+    "summary": "One Lagoon palette across JavaScript/TypeScript, common config formats, web languages and shell; Python keeps its dedicated mapping above.",
+    "covered": [
+      "JavaScript and JSX",
+      "TypeScript and TSX",
+      "JSON / JSONC",
+      "YAML",
+      "TOML",
+      "INI",
+      "dotenv",
+      "Java properties",
+      "CSS / SCSS / SASS",
+      "HTML",
+      "XML",
+      "Shell (Bash)",
+      "Markdown",
+      "plus existing Java, Kotlin, Go, Rust and other JetBrains syntax attributes recoloured to the same palette"
+    ],
+    "roles": {
+      "light": {
+        "keyword": "#B48EAD",
+        "string": "#88A76C",
+        "number": "#5E81AC",
+        "function": "#D8AC54",
+        "typeAndIdentifier": "#8FBCBB",
+        "comment": "#6B7785",
+        "operator": "#BF616A",
+        "punctuation": "#5C6166",
+        "documentText": "#2E3440"
+      },
+      "dark": {
+        "keyword": "#D6A3DE",
+        "string": "#A3BE8C",
+        "number": "#C0A7BB",
+        "function": "#EBCB8B",
+        "typeAndIdentifier": "#88C0D0",
+        "comment": "#8C9AAF",
+        "operator": "#D68691",
+        "punctuation": "#9DA9B8",
+        "documentText": "#D8DEE9"
+      }
+    },
+    "examples": "examples/languages/"
   }
 }

@@ -1,17 +1,20 @@
 <idea-plugin>
   <id>io.github.yuxbao.lagoon-reverie</id>
   <name>Lagoon Reverie</name>
-  <version>1.0.0</version>
+  <version>1.1.0</version>
   <vendor url="https://github.com/yuxbao">Yuxbao</vendor>
 
-  <description><![CDATA[Lagoon Reverie is a calm, low-saturation Python color
-    palette for JetBrains IDEs, with carefully tuned light and dark variants.
+  <description><![CDATA[Lagoon Reverie is a calm, low-saturation color palette
+    for JetBrains IDEs, with carefully tuned light and dark variants.
     Its name means "lagoon reverie" (潟湖遐想).
     <ul>
       <li><b>Lagoon Reverie Light</b> — cyan identifiers, orchid keywords and
       sage strings on a soft <code>#FCFCFC</code> canvas.</li>
       <li><b>Lagoon Reverie Dark</b> — brighter pastel syntax on the Nord Dark
       <code>#2E3440</code> background.</li>
+      <li>Complete Python palette plus coordinated JavaScript, TypeScript/TSX,
+      JSX, JSON, YAML, TOML, INI, dotenv, properties, CSS, HTML, XML, shell
+      and Markdown colors.</li>
     </ul>
     <h3>Install</h3>
     <p>Open <b>Settings → Editor → Color Scheme</b> and select
@@ -31,6 +34,14 @@
   ]]></description>
 
   <change-notes><![CDATA[
+    <h3>1.1.0</h3>
+    <ul>
+      <li>Expanded the Lagoon palette beyond Python: JavaScript and
+      TypeScript/TSX, JSON, YAML, TOML, INI, dotenv, properties, CSS, HTML,
+      XML, shell and Markdown.</li>
+      <li>Added missing JavaScript and TypeScript attribute keys and
+      coordinated configuration-file syntax colors in both Light and Dark.</li>
+    </ul>
     <h3>1.0.0</h3>
     <ul>
       <li>Lagoon Reverie Light and Lagoon Reverie Dark Python color schemes.</li>

@@ -1,0 +1,15 @@
+# Lagoon Reverie configuration
+name: lagoon-reverie
+theme:
+  light: Ayu Light (Islands UI)
+  dark: Nord Islands
+accent: "#88C0D0"
+depth: 3
+enabled: true
+empty: null
+items:
+  - alpha
+  - beta
+anchor: &shared "hello"
+alias: *shared
+escaped: "line\nbreak"

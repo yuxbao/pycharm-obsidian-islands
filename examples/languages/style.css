@@ -1,0 +1,17 @@
+/* Lagoon Reverie styles */
+:root {
+  --lagoon-cyan: #8FBCBB;
+  --lagoon-gold: #D8AC54;
+  --radius: 12px;
+}
+
+body {
+  margin: 0;
+  color: #2E3440;
+  background: #FCFCFC;
+  font-family: "JetBrains Mono", monospace;
+}
+
+.card::before {
+  opacity: 0.92;
+}

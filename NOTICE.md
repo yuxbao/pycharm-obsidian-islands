@@ -18,6 +18,10 @@ This repository modifies the schemes by:
 
 - overriding Python syntax attributes with a Lagoon Reverie palette derived
   from an Obsidian AnuPpuccin setup;
+- recolouring the base scheme's JavaScript, TypeScript, JSON, YAML, CSS,
+  HTML, shell, Markdown and other syntax attributes into that same palette,
+  and adding missing attribute keys for modern formats such as TOML, INI,
+  dotenv and additional TypeScript/JSON/YAML tokens (v1.1.0);
 - setting the default text foreground to the lagoon cyan used for Python
   identifiers;
 - softening neutral dark tones in the light scheme for readability;
@@ -41,7 +45,7 @@ installed separately from JetBrains Marketplace:
 Nord Islands is not bundled in this repository. Dark mode's `#2E3440`
 editor surface and related editor-surface colors follow the Nord Dark palette
 used by that theme; the editor scheme itself remains an Ayu-derived BSL-1.1
-scheme with this repository's Python overrides. Install Nord Islands from
+scheme with this repository's Lagoon overrides. Install Nord Islands from
 Marketplace if you want the matching window chrome.
 
 ## Obsidian / AnuPpuccin

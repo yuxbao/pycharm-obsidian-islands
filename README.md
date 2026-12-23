@@ -1,10 +1,11 @@
 # Lagoon Reverie for PyCharm
 
-**潟湖遐想** · a dual-mode, Obsidian-inspired Python palette for JetBrains PyCharm.
+**潟湖遐想** · a dual-mode, Obsidian-inspired palette for JetBrains PyCharm.
 
 Low-saturation cyan, orchid, sage and coral on a soft paper-white canvas for
 daylight; the same lagoon colors lifted onto Nord Dark `#2E3440` for night.
-Both modes are tuned for the **Islands UI** look.
+Both modes are tuned for the **Islands UI** look. The palette covers Python as
+well as TypeScript/JavaScript, common configuration formats and the web stack.
 
 <p align="center">
   <img src="screenshots/lagoon-reverie-light.png" width="49%" alt="Lagoon Reverie Light">
@@ -12,6 +13,15 @@ Both modes are tuned for the **Islands UI** look.
 </p>
 
 <p align="center"><sub>Lagoon Reverie Light · Ayu Light (Islands UI) &nbsp;&nbsp;|&nbsp;&nbsp; Lagoon Reverie Dark · Nord Islands</sub></p>
+
+<p align="center">
+  <img src="screenshots/lagoon-reverie-typescript-light.png" width="49%" alt="Lagoon Reverie Light TypeScript">
+  <img src="screenshots/lagoon-reverie-typescript-dark.png" width="49%" alt="Lagoon Reverie Dark TypeScript">
+</p>
+
+<p align="center"><sub>TypeScript in Lagoon Reverie Light and Lagoon Reverie Dark</sub></p>
+
+![TOML configuration in Lagoon Reverie Dark](screenshots/lagoon-reverie-config-dark.png)
 
 The Obsidian reference that started it all (AnuPpuccin + its extended
 Nord Light flavor):
@@ -29,7 +39,8 @@ Nord Light flavor):
 | `palette.json` | Final light and dark palettes in machine-readable form |
 | `plugin/` | JetBrains plugin source, build script and Marketplace distribution ZIP |
 | `examples/preview.py` | Sample Python for checking syntax colors |
-| `screenshots/` | Obsidian reference, light preview, dark preview |
+| `examples/languages/` | TypeScript, JavaScript, JSON, YAML, TOML, INI, dotenv, properties, CSS, HTML, Markdown and shell previews |
+| `screenshots/` | Obsidian reference plus Python, TypeScript and config previews |
 | `NOTICE.md` / `LICENSE` | Attribution and BSL-1.1 license text |
 
 ## The two modes
@@ -59,6 +70,42 @@ f-strings and string escapes, are in [`palette.json`](palette.json). Both
 schemes preserve the local editor font settings: **JetBrainsMono Nerd Font
 Mono**, 16 pt, line spacing 1.1, ligatures enabled.
 
+### Beyond Python
+
+Version 1.1.0 extends the same palette to the languages used around a typical
+Python project. Every existing non-Python syntax attribute was remapped from
+the original Ayu hues, and missing modern attribute keys were added for:
+
+- **JavaScript / JSX** and **TypeScript / TSX**
+- **JSON / JSONC**, **YAML**, **TOML**, **INI**, **dotenv** and Java
+  **properties**
+- **CSS / SCSS / SASS**, **HTML** and **XML**
+- **Shell (Bash)** and **Markdown**
+- Existing Java, Kotlin, Go, Rust and other language attributes in the base
+  scheme are recoloured to the same Lagoon hues as well
+
+| Role | Light | Dark |
+|---|---:|---:|
+| Keywords | `#B48EAD` | `#D6A3DE` |
+| Strings and escapes | `#88A76C` | `#A3BE8C` |
+| Numbers and literals | `#5E81AC` | `#C0A7BB` |
+| Functions, methods, decorators | `#D8AC54` | `#EBCB8B` |
+| Types, variables, keys and properties | `#8FBCBB` | `#88C0D0` |
+| Comments | `#6B7785` | `#8C9AAF` |
+| Operators | `#BF616A` | `#D68691` |
+| Punctuation | `#5C6166` | `#9DA9B8` |
+
+For example, TypeScript interfaces, classes, type aliases and parameters use
+the cyan family; keywords are orchid; strings are sage; regular expressions,
+decorators and function names are gold. JSON/YAML/TOML keys are cyan, string
+values green, and numbers/booleans/dates the blue-lilac pair. TOML, INI,
+dotenv and properties keys are mapped explicitly rather than left to the
+IDE fallback palette. A dedicated neutral `MARKDOWN_TEXT` attribute is also
+provided for Markdown prose.
+
+Try the samples in [`examples/languages/`](examples/languages/) in PyCharm to
+see each format in context.
+
 ## JetBrains Marketplace
 
 Lagoon Reverie is also packaged as a JetBrains plugin (plugin ID
@@ -66,15 +113,15 @@ Lagoon Reverie is also packaged as a JetBrains plugin (plugin ID
 
 **[Lagoon Reverie on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37645-lagoon-reverie)**
 
-Version 1.0.0 was submitted for the Marketplace review on 2026-12-23. JetBrains
-normally performs its final check within two business days; the listing is not
-public until that review is complete. After approval, install it from
+Version 1.1.0 (multi-language palette) was submitted for the Marketplace review
+on 2026-12-23. JetBrains normally performs its final check within two business
+days; the listing is not public until that review is complete. After approval, install it from
 **Settings → Plugins → Marketplace → Lagoon Reverie**, then find both schemes
 under **Settings → Editor → Color Scheme**.
 
 You can also test the uploaded build offline via
 **Settings → Plugins → gear → Install Plugin from Disk…** and selecting
-[`plugin/dist/lagoon-reverie-1.0.0.zip`](plugin/dist/lagoon-reverie-1.0.0.zip).
+[`plugin/dist/lagoon-reverie-1.1.0.zip`](plugin/dist/lagoon-reverie-1.1.0.zip).
 The plugin supplies the two editor color schemes. For the complete Islands UI
 appearance, still install the two free UI themes listed below.
 
@@ -188,8 +235,11 @@ affecting syntax colors.
 - Light mode keeps the original Obsidian AnuPpuccin (Nord Light) hues on an
   `#FCFCFC` surface with Ayu's warm accent and cool blue selection.
 - Dark mode switches the background and editor surfaces to the Nord Dark
-  palette used by Nord Islands, while the Python palette is brightened for
+  palette used by Nord Islands, while the syntax palette is brightened for
   comfortable reading on `#2E3440`.
+- JavaScript/TypeScript, configuration formats, the web stack and shell use
+  the same Lagoon roles as Python; missing modern attribute keys were added
+  instead of relying on the old Ayu fallback colors.
 - Neutral grays were deliberately softened: punctuation and definitions are
   `#5C6166` in light mode and `#9DA9B8` in dark mode, instead of black.
 
@@ -200,8 +250,9 @@ affecting syntax colors.
   operator color. Change **Python → Braces and Operators → Operation sign**
   to the punctuation color if you prefer dark/gray colons instead.
 - `TEXT` is global. Making ordinary Python identifiers the lagoon cyan also
-  affects text in other languages that falls back to the global default.
-  Non-Python syntax attributes follow the respective Islands base scheme.
+  affects plain text in other languages that falls back to the global
+  default. Language-specific tokens (including Markdown prose) are overridden
+  separately.
 - PyCharm's built-in Python highlighter has no standard attribute for
   arbitrary plain attribute access (`module.attribute`); calls are covered by
   `PY.METHOD_CALL`.
