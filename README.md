@@ -1,151 +1,204 @@
-# Obsidian Islands Light for PyCharm
+# Lagoon Reverie for PyCharm
 
-把 Obsidian 里低饱和、柔和的 Python 语法配色带进 PyCharm，并针对
-**Ayu Light (Islands UI)** 的浅色界面重新调整了背景、光标、选中态和暗色高亮。
+**潟湖遐想** · a dual-mode, Obsidian-inspired Python palette for JetBrains PyCharm.
 
-An Obsidian-inspired pastel Python palette for PyCharm, tuned for the
-**Ayu Light (Islands UI)** theme.
+Low-saturation cyan, orchid, sage and coral on a soft paper-white canvas for
+daylight; the same lagoon colors lifted onto Nord Dark `#2E3440` for night.
+Both modes are tuned for the **Islands UI** look.
 
-## Preview
+<p align="center">
+  <img src="screenshots/lagoon-reverie-light.png" width="49%" alt="Lagoon Reverie Light">
+  <img src="screenshots/lagoon-reverie-dark.png" width="49%" alt="Lagoon Reverie Dark">
+</p>
 
-Obsidian reference:
+<p align="center"><sub>Lagoon Reverie Light · Ayu Light (Islands UI) &nbsp;&nbsp;|&nbsp;&nbsp; Lagoon Reverie Dark · Nord Islands</sub></p>
+
+The Obsidian reference that started it all (AnuPpuccin + its extended
+Nord Light flavor):
 
 ![Obsidian reference](screenshots/obsidian-reference.jpg)
 
-PyCharm with `Obsidian Islands Light` + Ayu Light (Islands UI):
-
-![PyCharm Islands Light editor preview](screenshots/pycharm-islands-light.png)
-
-> The PyCharm screenshot is cropped to the editor area.
+> The PyCharm screenshots are cropped to the editor area.
 
 ## What's included
 
-- `themes/Obsidian Islands Light.icls` — the complete, importable PyCharm
-  editor color scheme.
-- `palette.json` — the final palette in a machine-readable form.
-- `examples/preview.py` — sample code used for checking syntax colors.
-- `screenshots/` — reference and result previews.
-- `LICENSE` / `NOTICE.md` — attribution and license information.
+| File | Purpose |
+|---|---|
+| `themes/Lagoon Reverie Light.icls` | Full editor color scheme for the light Islands UI |
+| `themes/Lagoon Reverie Dark.icls` | Full editor color scheme for the dark Islands UI |
+| `palette.json` | Final light and dark palettes in machine-readable form |
+| `examples/preview.py` | Sample Python for checking syntax colors |
+| `screenshots/` | Obsidian reference, light preview, dark preview |
+| `NOTICE.md` / `LICENSE` | Attribution and BSL-1.1 license text |
 
-## Tested environment
+## The two modes
 
-- PyCharm 2026.3 on macOS
-- [Ayu Islands](https://plugins.jetbrains.com/plugin/30373-ayu-islands)
-  v2.8.9, UI theme **Ayu Light (Islands UI)**
-  (`com.ayuislands.theme.light.islands`)
-- Editor font: JetBrainsMono Nerd Font Mono 17, line spacing 1.1,
-  ligatures enabled
-- Reference Obsidian theme: **AnuPpuccin** with the enabled
-  `extended-colorschemes` snippet and the **Nord** light flavor
-  (`ctp-nord-light`)
+| | Lagoon Reverie Light | Lagoon Reverie Dark |
+|---|---|---|
+| UI theme | **Ayu Light (Islands UI)** | **Nord Islands** |
+| UI theme ID | `com.ayuislands.theme.light.islands` | `com.scottmcmullan.nord-islands-theme` |
+| Editor scheme | `Lagoon Reverie Light` | `Lagoon Reverie Dark` |
+| Editor background | `#FCFCFC` | **Nord Dark `#2E3440`** |
+| Default identifiers | `#8FBCBB` | `#88C0D0` |
+| Keywords | `#B48EAD` | `#D6A3DE` |
+| Built-ins / method calls | `#D8AC54` | `#EBCB8B` |
+| Strings / docstrings | `#88A76C` | `#A3BE8C` |
+| Numbers | `#5E81AC` | `#C0A7BB` |
+| Comments / decorators | `#6B7785` | `#8C9AAF` |
+| Operators | `#BF616A` | `#D68691` |
+| Punctuation / definitions | `#5C6166` | `#9DA9B8` |
 
-The `.icls` file can also be imported without the Ayu Islands plugin. In that
-case the syntax colors work normally, but the surrounding IDE chrome will
-come from whichever UI theme you already use.
+The dark palette is intentionally a little more luminous than the light one:
+it is calibrated for contrast against Nord Dark `#2E3440`, not against black.
+The editor gutter, current-line highlight, selection, console background,
+indent guides and scrollbars are also from the Nord Dark family.
+
+Full per-token values, including annotations, parameters, local variables,
+f-strings and string escapes, are in [`palette.json`](palette.json). Both
+schemes preserve the local editor font settings: **JetBrainsMono Nerd Font
+Mono**, 16 pt, line spacing 1.1, ligatures enabled.
+
+## Requirements
+
+Tested on **PyCharm 2026.3 (macOS)**.
+
+For the complete Islands UI appearance, install both free IDE themes from
+JetBrains Marketplace:
+
+1. [Ayu Islands](https://plugins.jetbrains.com/plugin/30373-ayu-islands)
+   v2.8.9 — light UI **Ayu Light (Islands UI)**.
+2. [Nord Islands](https://plugins.jetbrains.com/plugin/30841-nord-islands)
+   v1.0.4 — dark UI **Nord Islands**.
+
+The `.icls` files are self-contained editor schemes and can also be imported
+without the UI plugins; only the surrounding window chrome will then come
+from your current UI theme.
 
 ## Installation
 
-### 1. Ayu Islands UI (optional, recommended)
+### 1. Install the two editor schemes
 
-1. Install the **Ayu Islands** plugin from JetBrains Marketplace.
-2. Open **Settings → Appearance & Behavior → Appearance**.
-3. Set **Theme** to **Ayu Light (Islands UI)**.
-   The orange accent used by this theme is `#F29718`.
+**Settings → Editor → Color Scheme → gear → Import Scheme…** and import both:
 
-If you also want the exact pairing, the corresponding UI theme ID is
-`com.ayuislands.theme.light.islands`.
+- `themes/Lagoon Reverie Light.icls`
+- `themes/Lagoon Reverie Dark.icls`
 
-### 2. Import the color scheme
-
-1. Open **Settings → Editor → Color Scheme**.
-2. Open the gear menu next to the scheme selector and choose
-   **Import Scheme…**.
-3. Pick `themes/Obsidian Islands Light.icls`.
-4. Select **Obsidian Islands Light** and apply.
-
-On macOS you can also copy the file into the PyCharm configuration directory
-and restart PyCharm:
+Or copy them into PyCharm's configuration folder and restart the IDE. On
+macOS with PyCharm 2026.3 that is:
 
 ```bash
-cp "themes/Obsidian Islands Light.icls" \
-  "$HOME/Library/Application Support/JetBrains/PyCharm2026.3/colors/"
+cp themes/Lagoon\ Reverie\ Light.icls \
+   themes/Lagoon\ Reverie\ Dark.icls \
+   "$HOME/Library/Application Support/JetBrains/PyCharm2026.3/colors/"
 ```
 
-The version in the directory name may differ for other PyCharm releases.
+The version in the directory name will differ for other PyCharm releases.
+
+### 2. Install and pair the UI themes
+
+1. Install **Ayu Islands** and **Nord Islands** from Marketplace and restart
+   PyCharm once.
+2. Open **Settings → Appearance & Behavior → Appearance**.
+3. Set the light UI theme to **Ayu Light (Islands UI)** and the dark UI theme to
+   **Nord Islands**.
+4. Set the light editor scheme to **Lagoon Reverie Light** and the dark editor
+   scheme to **Lagoon Reverie Dark**.
+5. Turn on **Sync with OS** so PyCharm follows macOS light/dark appearance.
+
+**Ayu Islands users:** turn off Ayu Islands' own *Follow system appearance*
+setting. It competes with PyCharm's native Sync with OS. The native pairing
+above is what was tested for this release.
+
+On macOS the resulting `options/laf.xml` contains the following pairings:
+
+```xml
+<component name="LafManager" autodetect="true">
+  <laf themeId="com.ayuislands.theme.light.islands" />
+  <preferred-light-laf themeId="com.ayuislands.theme.light.islands" />
+  <preferred-dark-laf themeId="com.scottmcmullan.nord-islands-theme" />
+  <preferred-light-editor-scheme editorSchemeId="Lagoon Reverie Light" />
+  <preferred-dark-editor-scheme editorSchemeId="Lagoon Reverie Dark" />
+  <!-- laf-to-scheme mappings are maintained by the IDE -->
+</component>
+```
+
+Change the OS appearance and PyCharm should move between the light pair and
+the dark pair on its own. The two themes and both editor schemes are kept
+separately, so either can also be selected manually if you prefer.
 
 ### 3. Optional font
 
-The included scheme carries the original font settings:
-`JetBrainsMono Nerd Font Mono`, 17 pt, line spacing 1.1, ligatures on.
-You can change them in **Settings → Editor → Color Scheme → Color Scheme Font**
-or **Font** without affecting the syntax colors.
+The schemes carry the original font settings. You can change them under
+**Settings → Editor → Color Scheme → Color Scheme Font** or **Font** without
+affecting syntax colors.
 
-## Palette
+## Palette detail
 
-The syntax hues come from the active Obsidian AnuPpuccin Nord Light palette.
-The dark neutral tones were then softened for the Islands UI light surfaces.
+### Python syntax
 
-| Role | PyCharm attribute(s) | Color |
-|---|---|---|
-| Editor background | `TEXT` background | `#FCFCFC` |
-| Default identifiers / annotations / keyword arguments / direct function calls | `TEXT` foreground, `PY.ANNOTATION`, `PY.KEYWORD_ARGUMENT`, `PY.FUNCTION_CALL` | `#8FBCBB` |
-| Keywords (`from`, `import`, `class`, `def`, `return`, …) | `PY.KEYWORD`, `PY.KEYWORD.OPERATOR` | `#B48EAD` |
-| Built-in names (`str`, `print`, …) | `PY.BUILTIN_NAME` | `#D8AC54` |
-| Numbers | `PY.NUMBER` | `#5E81AC` |
-| Strings, docstrings, escapes | `PY.STRING.U`, `PY.STRING.B`, `PY.DOC_COMMENT`, `PY.VALID_STRING_ESCAPE` | `#88A76C` |
-| Comments and decorators | `PY.LINE_COMMENT`, `PY.DECORATOR` | `#6B7785` |
-| Operators (`=`, `+`, `->`, …) | `PY.OPERATION_SIGN` | `#BF616A` |
-| Punctuation and definitions | `PY.PARENTHS`, `PY.BRACKETS`, `PY.BRACES`, `PY.COMMA`, `PY.DOT`, `PY.CLASS_DEFINITION`, `PY.FUNC_DEFINITION`, `PY.NESTED_FUNC_DEFINITION` | `#5C6166` |
-| Method calls (`.invoke()`, …) | `PY.METHOD_CALL` | `#D8AC54` |
-| Parameters / local variables / special names / type parameters | `PY.PARAMETER`, `PY.SELF_PARAMETER`, `PY.LOCAL_VARIABLE`, `PY.PREDEFINED_*`, `PY.TYPE_PARAMETER` | `#8FBCBB` |
-| Invalid string escape | `PY.INVALID_STRING_ESCAPE` | `#BF616A` |
+| Role | Light | Dark |
+|---|---:|---:|
+| Default identifiers | `#8FBCBB` | `#88C0D0` |
+| Keywords / keyword operators | `#B48EAD` | `#D6A3DE` |
+| Built-in names | `#D8AC54` | `#EBCB8B` |
+| Numbers | `#5E81AC` | `#C0A7BB` |
+| Strings, docstrings, valid escapes | `#88A76C` | `#A3BE8C` |
+| Comments, decorators | `#6B7785` | `#8C9AAF` |
+| Operators / invalid escapes | `#BF616A` | `#D68691` |
+| Punctuation, class/function definitions | `#5C6166` | `#9DA9B8` |
+| Keyword arguments, function calls, annotations | `#8FBCBB` | `#88C0D0` |
+| Method calls | `#D8AC54` | `#EBCB8B` |
+| Parameters, locals, special names, type parameters | `#8FBCBB` | `#88C0D0` |
 
-The f-string-specific attributes are kept in the same green string family as
-the Obsidian reference.
+### Islands UI surfaces
 
-### Islands UI integration
+| Surface | Light | Dark |
+|---|---:|---:|
+| Editor / gutter background | `#FCFCFC` | `#2E3440` |
+| Caret | `#F29718` | `#D8DEE9` |
+| Current-line background | `#F297181A` | `#3B4252` |
+| Selection | `#035BD626` | `#434C5E` |
+| Line numbers | `#828E9F66` | `#4C566A` |
+| Indent guides | `#828E9F2E` | `#3B4252` |
+| Console background | `#F8F9FA` | `#2E3440` |
+| Search-result background | `#FFE294` | `#434C5E` |
 
-The non-Python portion and editor chrome come from **Ayu Islands Light**:
+## Design notes
 
-| Surface | Color |
-|---|---|
-| Caret | `#F29718` |
-| Current-line highlight | `#F297181A` |
-| Selection | `#035BD626` |
-| Inactive selection | `#035BD612` |
-| Gutter background | `#FCFCFC` |
-| Line numbers | `#828E9F66` |
-| Indent guides | `#828E9F2E` |
-| Console background | `#F8F9FA` |
-| Search result background | `#FFE294` |
-
-Compared with the first Obsidian-only version, the neutral darks were made
-less black for the white Islands UI background:
-
-- punctuation, class names, function definitions: `#2E3440` → `#5C6166`
-- comments and decorators: `#434C5E` → `#6B7785`
+- Light mode keeps the original Obsidian AnuPpuccin (Nord Light) hues on an
+  `#FCFCFC` surface with Ayu's warm accent and cool blue selection.
+- Dark mode switches the background and editor surfaces to the Nord Dark
+  palette used by Nord Islands, while the Python palette is brightened for
+  comfortable reading on `#2E3440`.
+- Neutral grays were deliberately softened: punctuation and definitions are
+  `#5C6166` in light mode and `#9DA9B8` in dark mode, instead of black.
 
 ## Known limitations
 
-- PyCharm maps both `=` and `:` to `PY.OPERATION_SIGN`. This theme keeps that
-  attribute red (`#BF616A`) to match Obsidian's red `=`, so colons are also
-  red. If you prefer dark colons, change
-  **Python → Braces and Operators → Operation sign** to `#5C6166`; the `=`
-  sign will then be dark too.
-- `TEXT` is a global default, so making ordinary Python identifiers cyan
-  also affects text that falls back to the global default in other languages.
-  Non-Python syntax attributes are otherwise taken from Ayu Islands Light.
-- PyCharm's built-in Python highlighter has no separate standard attribute
-  for arbitrary attribute access such as `module.attribute`; calls are covered
-  by `PY.METHOD_CALL`.
+- PyCharm maps both `=` and `:` to `PY.OPERATION_SIGN`. The theme keeps that
+  attribute chromatic (`#BF616A` light / `#D68691` dark), so colons match the
+  operator color. Change **Python → Braces and Operators → Operation sign**
+  to the punctuation color if you prefer dark/gray colons instead.
+- `TEXT` is global. Making ordinary Python identifiers the lagoon cyan also
+  affects text in other languages that falls back to the global default.
+  Non-Python syntax attributes follow the respective Islands base scheme.
+- PyCharm's built-in Python highlighter has no standard attribute for
+  arbitrary plain attribute access (`module.attribute`); calls are covered by
+  `PY.METHOD_CALL`.
 
 ## Credits and license
 
-The theme is a modified version of the **Ayu Islands Light** editor scheme
-from [Ayu Islands](https://github.com/barad1tos/ayu-jetbrains) by
-Roman Borodavkin. Ayu Islands is licensed under the Business Source License
-1.1 (BSL-1.1); see `LICENSE` and `NOTICE.md`.
+Light is based on the **Ayu Islands Light** editor scheme; dark is based on
+**Ayu Islands Dark**. Ayu Islands is © 2026 Roman Borodavkin and licensed
+under BSL-1.1. This repository is a modified community derivative and is not
+an official Ayu Islands release. See [`LICENSE`](LICENSE) and
+[`NOTICE.md`](NOTICE.md).
 
-The Obsidian-side inspiration is [AnuPpuccin](https://github.com/AnubisNekhet/AnuPpuccin)
-with its extended Nord Light flavor. Only color values were used as
-inspiration; no Obsidian theme CSS is bundled here.
+Dark adds a Nord Dark surface palette (`#2E3440`) and pairs with the
+separately installed **Nord Islands** UI theme by Scott McMullan. Nord Islands
+is not bundled here; please install it from Marketplace.
+
+The palette originated from an Obsidian setup using
+[AnuPpuccin](https://github.com/AnubisNekhet/AnuPpuccin) with its extended
+Nord Light / Nord Dark flavors. Only color values and small sample code are
+included; no Obsidian theme CSS is bundled.
