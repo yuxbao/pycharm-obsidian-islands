@@ -1,0 +1,52 @@
+<idea-plugin>
+  <id>io.github.yuxbao.lagoon-reverie</id>
+  <name>Lagoon Reverie</name>
+  <version>1.0.0</version>
+  <vendor url="https://github.com/yuxbao">Yuxbao</vendor>
+
+  <description><![CDATA[
+    <h2>Lagoon Reverie（潟湖遐想）</h2>
+    <p>A calm, low-saturation Python palette for JetBrains IDEs, with a
+    carefully tuned light and dark variant.</p>
+    <ul>
+      <li><b>Lagoon Reverie Light</b> — cyan identifiers, orchid keywords and
+      sage strings on a soft <code>#FCFCFC</code> canvas.</li>
+      <li><b>Lagoon Reverie Dark</b> — brighter pastel syntax on the Nord Dark
+      <code>#2E3440</code> background.</li>
+    </ul>
+    <h3>Install</h3>
+    <p>Open <b>Settings → Editor → Color Scheme</b> and select
+    <b>Lagoon Reverie Light</b> or <b>Lagoon Reverie Dark</b>.</p>
+    <h3>Islands UI look</h3>
+    <p>This plugin supplies the editor color schemes. For the complete
+    Islands UI appearance used in the previews, install the free
+    <b>Ayu Islands</b> plugin (light UI: Ayu Light (Islands UI)) and the
+    <b>Nord Islands</b> plugin (dark UI: Nord Islands), choose them as your
+    light/dark UI themes, then enable <b>Sync with OS</b> in
+    <b>Appearance &amp; Behavior → Appearance</b>.</p>
+    <p>Source, palette, manual installation and auto-switch notes:
+    <a href="https://github.com/yuxbao/pycharm-obsidian-islands">github.com/yuxbao/pycharm-obsidian-islands</a></p>
+    <p>Light and dark editor schemes are modified from Ayu Islands
+    (© Roman Borodavkin, BSL-1.1). The dark variant uses a Nord Dark surface
+    palette and pairs with Nord Islands by Scott McMullan.</p>
+  ]]></description>
+
+  <change-notes><![CDATA[
+    <h3>1.0.0</h3>
+    <ul>
+      <li>Lagoon Reverie Light and Lagoon Reverie Dark Python color schemes.</li>
+      <li>Light tuned for Ayu Light (Islands UI); dark tuned for Nord Islands
+      with the Nord Dark <code>#2E3440</code> editor background.</li>
+    </ul>
+  ]]></change-notes>
+
+  <idea-version since-build="253" />
+  <depends>com.intellij.modules.lang</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <bundledColorScheme id="io.github.yuxbao.lagoon-reverie.light"
+                        path="/themes/Lagoon Reverie Light" />
+    <bundledColorScheme id="io.github.yuxbao.lagoon-reverie.dark"
+                        path="/themes/Lagoon Reverie Dark" />
+  </extensions>
+</idea-plugin>
